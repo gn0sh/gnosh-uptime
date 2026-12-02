@@ -14,6 +14,7 @@
     { "name": "Quick Invoice support page", "url": "https://gnoshcodes.com/quick-invoice/support/" },
     { "name": "Bambu Studio skills page", "url": "https://gnoshcodes.com/makers/" },
     { "name": "Daylight records site", "url": "https://daylight.gnoshcodes.com/" },
-    { "name": "Daylight Digest", "url": "https://daylight.gnoshcodes.com/digest/" }
+    { "name": "Daylight Digest", "url": "https://daylight.gnoshcodes.com/digest/" },
+    { "name": "daylightdigest.org forward", "url": "https://daylightdigest.org/" }
   ]
 }
